@@ -1,0 +1,3 @@
+# Netlify: rutas que no deben quedar públicas.
+# Guía de armado de la base: describe tablas y políticas, no es para visitantes.
+/SETUP-SUPABASE.md  /  301!
